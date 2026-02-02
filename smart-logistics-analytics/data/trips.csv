@@ -1,0 +1,3 @@
+trip_id,vehicle_id,driver_id,date,km,route_name
+T001,V001,D001,2026-01-23,120.5,Istanbul-Ankara
+T002,V002,D002,2026-01-24,90.0,Ankara-Eskisehir

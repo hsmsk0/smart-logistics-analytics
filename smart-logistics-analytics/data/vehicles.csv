@@ -1,0 +1,3 @@
+vehicle_id,plate,model,year,status
+V001,34ABC123,Ford Transit,2020,AVAILABLE
+V002,06DEF456,Fiat Ducato,2019,AVAILABLE

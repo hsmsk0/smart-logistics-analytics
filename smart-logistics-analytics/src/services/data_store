@@ -1,0 +1,6 @@
+# This file will be used to read data from CSV files.
+import csv
+print("data_store is running")
+
+file_path = "data/vehicles.csv"
+open(file_path)
